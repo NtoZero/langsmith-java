@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.0-beta.33](https://github.com/langchain-ai/langsmith-java/compare/v0.1.0-beta.32...v0.1.0-beta.33) (2026-12-17)
+
+
+### Features
+
+* chart thread evaluator feedback on coding agent overviews ([e53a6ff](https://github.com/langchain-ai/langsmith-java/commit/e53a6ff2fc449f2075dcf93bf6731cee76967b76))
+* **sandboxes:** 7-day sandbox memory lifetime, enforced per workspace by flag, warn-only by default ([7c46e6f](https://github.com/langchain-ai/langsmith-java/commit/7c46e6f4d0ec61b6ee1125701e1768670e7c35a5))
+* **sandboxes:** serve download links from a stored copy behind a 16-character token ([c114613](https://github.com/langchain-ai/langsmith-java/commit/c114613d29df64781f289cf2d4abbc4fd11b38c3))
+* show elapsed duration in the Threads table ([e56d449](https://github.com/langchain-ai/langsmith-java/commit/e56d449dfbce87b8a52be914222dbe70bce06a59))
+
+
+### Documentation
+
+* **sandboxes:** backtick placeholder URLs in API field descriptions ([6e229b3](https://github.com/langchain-ai/langsmith-java/commit/6e229b36ad4d0d276183b1eae98a1ee007e00c45))
+
 ## [0.1.0-beta.32](https://github.com/langchain-ai/langsmith-java/compare/v0.1.0-beta.31...v0.1.0-beta.32) (2026-12-16)
 
 
